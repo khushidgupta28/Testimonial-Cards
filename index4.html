@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonial Cards</title>
+   
+<STYLE>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', 'sans-serif', 'geneva';
+}
+
+body {
+    background-color: #f9f9f6; /* Changed from red/grey to a clean background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 900px;
+    gap: 24px;
+    width: 100%;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-dark .bubble {
+    background-color: #1e2229;
+    color: white;
+    padding: 24px;
+    border-radius: 20px;
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.card-dark .bubble::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 40px;
+    border-width: 10px 10px 0;
+    border-style: solid;
+    border-color: #1e2229 transparent;
+}
+
+.card-light .bubble {
+    border: 1.5px solid #1e2229;
+    background-color: transparent;
+    padding: 24px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+/* Fixed the typo from .user to .user-info to match HTML */
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-left: 15px;
+}
+
+.avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user-info h3 {
+    font-size: 1rem;
+    color: #1e2229;
+}
+
+.user-info span {
+    font-size: 0.85rem;
+    color: #1e2229;
+}
+
+.card-image .large-photo {
+    width: 100%;
+    height: 100%;
+    max-height: 320px;
+    object-fit: cover;
+    border-radius: 24px;
+}
+</STYLE>
+</head>
+<body>
+
+    <div class="grid">
+        
+        <article class="card card-dark">
+            <div class="bubble">
+                <p>"I have been solving all the project ideas on roadmap.sh and I am surprised how far I have come from where I started."</p>
+                <br><strong>Highly recommended!</strong>
+            </div>
+            <div class="user-info">
+                <img src="C:\Users\Win\Downloads\image_avatar.webp" alt="Artem Jones" class="avatar">
+                <div>
+                    <h3>Artem Jones</h3>
+                    <span>Junior Frontend Developer</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="card card-light">
+            <div class="bubble">
+                <p>"Since starting my career in 2021, I have only followed one resource, roadmap.sh. It truly helped me go from 0 to having a job and changing the financial trajectory of my family."</p>
+            </div>
+            <div class="user-info">
+                <img src="C:\Users\Win\Downloads\image_avatar.webp" alt="Artem Jones" class="avatar">
+                <div>
+                    <h3>Artem Jones</h3>
+                    <span>Junior Frontend Developer</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="card card-image">
+            <img src="C:\Users\Win\Downloads\image_avatar.webp" alt="Jackie Mackle" class="large-photo">
+        </article>
+
+        <article class="card card-review">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <h2>Jackie Mackle</h2>
+            <span class="role">Engineering Manager</span>
+            <p>I find myself recommending roadmap.sh to all the internees or junior developers. It's a great way to skill up and grow in your career.</p>
+        </article>
+
+    </div>
+
+</body>
+</html>
